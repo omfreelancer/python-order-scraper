@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Orders Admin</title>
+  </head>
+  <body>
+    <h1>Orders</h1>
+
+    <div class="filters">
+      <span>Showing: Last 30 days</span>
+      <span>Currency: USD</span>
+    </div>
+
+    <table id="orders" aria-label="Orders table">
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Date</th>
+          <th>Customer</th>
+          <th>Total</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr class="order">
+          <td class="order-id">1001</td>
+          <td class="order-date">2026-01-10</td>
+          <td class="order-customer">Amina El</td>
+          <td class="order-total">$39.99</td>
+          <td class="order-status">Paid</td>
+        </tr>
+
+        <tr class="order">
+          <td class="order-id">1002</td>
+          <td class="order-date">2026-01-12</td>
+          <td class="order-customer">Youssef B</td>
+          <td class="order-total">$120.00</td>
+          <td class="order-status">Pending</td>
+        </tr>
+
+        <tr class="order">
+          <td class="order-id">1003</td>
+          <td class="order-date">2026-01-13</td>
+          <td class="order-customer">Sara K</td>
+          <td class="order-total">$1,250.50</td>
+          <td class="order-status">Shipped</td>
+        </tr>
+
+        <tr class="order">
+          <td class="order-id">1004</td>
+          <td class="order-date">2026-01-14</td>
+          <td class="order-customer">
+            <a href="/customers/44">Hassan R</a>
+          </td>
+          <td class="order-total">$0.00</td>
+          <td class="order-status">Refunded</td>
+        </tr>
+
+        <tr class="order">
+          <td class="order-id">1005</td>
+          <td class="order-date">2026-01-15</td>
+          <td class="order-customer">  Imane  Z  </td>
+          <td class="order-total"> $ 59.90 </td>
+          <td class="order-status">paid</td>
+        </tr>
+
+        <tr class="order">
+          <td class="order-id">1006</td>
+          <td class="order-date">2026-01-16</td>
+          <td class="order-customer"></td>
+          <td class="order-total">$15.00</td>
+          <td class="order-status">Cancelled</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
